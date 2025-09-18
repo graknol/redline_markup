@@ -1,0 +1,19 @@
+name: redline_markup_example
+version: 0.1.0
+description: Example app for redline_markup
+publish_to: none
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  redline_markup:
+    path: ../
+  file_picker: ^10.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
